@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "Vintage Camera",
+    "description": "Classic film camera in excellent condition, perfect for collectors and photography enthusiasts.",
+    "currentBidPrice": "$350",
+    "timeLeft": "2 days left",
+    "bidsCount": 14,
+    "image": "https://i.ibb.co.com/4gn7ZVSB/Bid1-min.png"
+  },
+  {
+    "id": 2,
+    "title": "Electric Guitar",
+    "description": "High-quality electric guitar with a solid body and rich sound, suitable for professionals and beginners.",
+    "currentBidPrice": "$1,200",
+    "timeLeft": "3 days left",
+    "bidsCount": 21,
+    "image": "https://i.ibb.co.com/JWVccb82/Bid2-min.png"
+  },
+  {
+    "id": 3,
+    "title": "Apple Macintosh 128K",
+    "description": "Iconic 1984 Apple Macintosh 128K computer, a rare collectible in working condition.",
+    "currentBidPrice": "$8,500",
+    "timeLeft": "5 days left",
+    "bidsCount": 32,
+    "image": "https://i.ibb.co.com/4Rjpsx96/Bid3-min.png"
+  },
+  {
+    "id": 4,
+    "title": "Rolex Submariner",
+    "description": "Luxury Rolex Submariner watch with stainless steel case and classic black dial.",
+    "currentBidPrice": "$12,000",
+    "timeLeft": "1 day left",
+    "bidsCount": 45,
+    "image": "https://i.ibb.co.com/wrpqCj40/Bid4-min.png"
+  },
+  {
+    "id": 5,
+    "title": "Mid-Century Eames Lounge Chair",
+    "description": "Authentic mid-century modern Eames lounge chair inspired by classic design aesthetics.",
+    "currentBidPrice": "$9,800",
+    "timeLeft": "4 days left",
+    "bidsCount": 19,
+    "image": "https://i.ibb.co.com/gZSkY30c/Bid5-min.png"
+  },
+  {
+    "id": 6,
+    "title": "Screen Print Artwork",
+    "description": "Limited edition screen print artwork featuring bold colors and contemporary style.",
+    "currentBidPrice": "$650",
+    "timeLeft": "6 hours left",
+    "bidsCount": 11,
+    "image": "https://i.ibb.co.com/0pSV1Pjd/Bid7-min.png"
+  },
+
+    {
+    "id": 7,
+    "title": "F. Scott Fitzgerald First Edition Book",
+    "description": "Rare first edition novel by F. Scott Fitzgerald, a prized collectible for literature enthusiasts.",
+    "currentBidPrice": "$15,000",
+    "timeLeft": "6 days left",
+    "bidsCount": 27,
+    "image": "https://i.ibb.co.com/3yBCtFrr/Bid6-min.png"
+  }
+]
